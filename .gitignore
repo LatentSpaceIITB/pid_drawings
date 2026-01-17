@@ -1,0 +1,26 @@
+# Exclude PID2Graph data directory
+data/PID2Graph/
+data/PID2Graph.zip
+data/wget-log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
